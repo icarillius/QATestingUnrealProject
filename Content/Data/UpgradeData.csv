@@ -1,0 +1,14 @@
+Index,UpgradeName,Upgrade1Text,Upgrade1,Upgrade2Text,Upgrade2,Upgrade3Text,Upgrade3
+SwordSide,SwordSide,Increases Damage by 10%,1,Increase range by 10%,1,Incrase Damage by 10%,1
+RangeArrow,RangeArrow,Increases Damage by 10%,1,Increase Damage by 5%,1,Incrase Damage by 5%,0.5
+RangeFireBall,RangeFireBall,Increases Damage by 10%,1,Increase Damage by 5%,0.5,Incrase Damage by 5%,0.5
+Aura,Aura,Increases Damage by 10%,1,Increase Radius by 10%,1,Incrase Damage by 5%,0.5
+DaggerStab,DaggerStab,Increases Damage by 10%,1,Increase range by 10%,1,Incrase Damage by 5%,0.5
+AxeSide,AxeSide,Increases Damage by 10%,1,Increase range by 10%,1,Incrase Damage by 5%,0.5
+Music,Music,Increases Damage by 10%,1,Increase Damage by 5%,0.5,Incrase Damage by 5%,0.5
+Magic Missile,Magic Missile,Increases Damage by 10%,1,Increase Damage by 5%,0.5,Incrase Damage by 5%,0.5
+SpeedFast,SpeedFast,Increases Speed by 15%,1.5,Increases Speed by 10%,1.5,Increases Speed by 15%,1.5
+SpeedMedium,SpeedMedium,Increases Speed by 10%,1,Increases Speed by 10%,1,Increases Speed by 10%,1
+SpeedSlow,SpeedSlow,Increases Speed by 5%,0.5,Increases Speed by 5%,0.5,Increases Speed by 5%,0.5
+Armour,Armour,Increases Health by 5%,5,Increases Health by 5%,5,Increases Health by 5%,5
+ArmourHeavy,ArmourHeavy,Increases Health by 10%,10,Increases Health by 10%,10,Increases Health by 10%,10

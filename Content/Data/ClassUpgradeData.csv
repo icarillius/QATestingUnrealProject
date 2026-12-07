@@ -1,0 +1,11 @@
+Index,CharacterType,Upgrade1,Upgrade2,Upgrade3,Upgrade4
+Barbarian,Barbarian,SwordSide,SpeedFast,Aura,Armour
+Wizard,Wizard,Magic Missile,SpeedMedium,DaggerStab,DaggerStab
+Knight,Knight,SwordSide,ArmourHeavy,SpeedMedium,Armour
+ElfRanger,ElfRanger,RangeArrow,SpeedFast,DaggerStab,Armour
+ElfRogue,ElfRogue,DaggerStab,SpeedFast,RangeArrow,Armour
+DwarfWarrior,DwarfWarrior,AxeSide,SpeedSlow,ArmourHeavy,RangeArrow
+FireMage,FireMage,RangeFireBall,SpeedMedium,Armour,DaggerStab
+Paladin,Paladin,Aura,ArmourHeavy,SpeedMedium,SwordSide
+Bard,Bard,Music,SpeedFast,DaggerStab,Armour
+Warrior,Warrior,SwordSide,ArmourHeavy,RangeArrow,SpeedMedium
